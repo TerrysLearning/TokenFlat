@@ -7,9 +7,6 @@ with one scalar $\alpha$. Detail instructions such as "ultra detailed" raise the
 inside each feature token. T♭ mimics this effect directly: it moves the channel energy of every image token
 towards a uniform distribution, which gives more direct, structure-preserving control.
 
-- $\alpha > 0$ adds detail, $\alpha < 0$ removes detail, and $\alpha = 0$ is the baseline.
-- A time-aware scheduler concentrates the effect on intermediate noise levels, peaking at $\sigma_t = \rho$.
-
 Supported models: FLUX.2-klein-9B (`flux2k`), FLUX.2-klein-base-9B (`flux2k_base`), and Qwen-Image (`qwen`).
 
 ## Installation
